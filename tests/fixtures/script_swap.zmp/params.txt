@@ -1,0 +1,6 @@
+[PARAMS]
+name=Перестановка координат
+DefURLBase=https://tiles.example.invalid/
+License=Тестовые данные
+projection=1
+

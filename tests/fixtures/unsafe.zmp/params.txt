@@ -1,0 +1,5 @@
+[PARAMS]
+name=Опасный пример
+DefURLBase=https://tiles.example.invalid/
+projection=1
+

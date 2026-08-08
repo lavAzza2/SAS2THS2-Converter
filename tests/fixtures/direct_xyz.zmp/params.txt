@@ -1,0 +1,11 @@
+[PARAMS]
+GUID={00000000-0000-0000-0000-000000000001}
+name=Обезличенная карта
+DefURLBase=https://tiles-{s}.example.invalid/{z}/{x}/{y}.png
+ServerNames=a,b,c
+RequestHead=Referer: https://example.invalid/\r\nX-Test: fixture
+License=Тестовые данные
+projection=1
+Ext=.png
+ContentType=image/png
+

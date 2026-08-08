@@ -1,0 +1,4 @@
+begin
+  ResultURL := GetURLBase + IntToStr(GetZ-1) + '/' + IntToStr(GetY) + '/' + IntToStr(GetX) + '.png?style=test';
+end.
+

@@ -1,0 +1,5 @@
+begin
+  Downloader.DoHttpRequest(GetURLBase, '', '', h, d);
+  ResultURL := GetURLBase + IntToStr(GetZ) + '/' + IntToStr(GetX) + '/' + IntToStr(GetY);
+end.
+
